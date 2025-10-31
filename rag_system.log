@@ -1,0 +1,1 @@
+{"timestamp": "2025-05-24T19:43:54.346457", "level": "ERROR", "module": "rag", "message": "Query failed: Index path ./data/faiss_index not found"}
