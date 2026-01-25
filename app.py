@@ -13,4 +13,7 @@ app.include_router(rag.router, prefix="/api/v1", tags=["RAG"])
 @app.on_event("startup")
 async def startup():
     from config import logging_config
+
     logging_config.setup_logging()
+
+#test comment
